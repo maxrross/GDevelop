@@ -71,7 +71,7 @@ module.exports = [
     "languageCode": "en",
     "languageName": "English",
     "languageNativeName": "English",
-    "translationRatio": 0.09509509509509506
+    "translationRatio": 0.09507130347760817
   },
   {
     "languageCode": "eo_UY",
@@ -137,7 +137,7 @@ module.exports = [
     "languageCode": "id_ID",
     "languageName": "Indonesian",
     "languageNativeName": "Bahasa Indonesia",
-    "translationRatio": 0.9738262552194724
+    "translationRatio": 0.9775944597209492
   },
   {
     "languageCode": "ig_NG",
@@ -227,7 +227,7 @@ module.exports = [
     "languageCode": "pseudo_LOCALE",
     "languageName": "for development only",
     "languageNativeName": "Pseudolocalization",
-    "translationRatio": 0.9964964964964965
+    "translationRatio": 0.9964973730297724
   },
   {
     "languageCode": "pt_BR",
@@ -341,7 +341,7 @@ module.exports = [
     "languageCode": "vi_VN",
     "languageName": "Vietnamese",
     "languageNativeName": "Tiếng Việt",
-    "translationRatio": 0.9833995315205214
+    "translationRatio": 0.9852327120888074
   },
   {
     "languageCode": "yo_NG",
